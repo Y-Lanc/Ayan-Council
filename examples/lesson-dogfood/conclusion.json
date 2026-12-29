@@ -1,0 +1,146 @@
+{
+  "packet_sha256": "e30a34f3f8f5eac84a074910c92ca68cb5bcabd1178c032fff09a44eea416fe4",
+  "status": "ok",
+  "passed": [
+    "K01",
+    "K02",
+    "K03"
+  ],
+  "failed": [],
+  "abstained": [],
+  "unresolved": [],
+  "votes": [
+    {
+      "seat": "aa",
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "当前缺口下 B 成立",
+      "falsifier": "快照补齐后仍选 B"
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K02",
+      "recommend": true,
+      "reason": "补齐快照即可切 A，终稿仍留人",
+      "falsifier": "触发器无法锁定快照"
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K03",
+      "recommend": true,
+      "reason": "这是任何方案的底线",
+      "falsifier": "包内不要求可重推"
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "决定性环节要留在人手里",
+      "falsifier": "记录链能真正独立于执行者"
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K02",
+      "recommend": true,
+      "reason": "若快照能锁定并可验，A 可接受",
+      "falsifier": "快照无法校验"
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K03",
+      "recommend": true,
+      "reason": "底线不可省",
+      "falsifier": "包内不要求绑定"
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "缺快照时 B 最稳",
+      "falsifier": "快照补齐"
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K02",
+      "recommend": true,
+      "reason": "补齐后切 A 是可行路径",
+      "falsifier": "绑定缺失仍计票"
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K03",
+      "recommend": true,
+      "reason": "这是前提不是选项",
+      "falsifier": "包内不要求"
+    }
+  ],
+  "advisory": [],
+  "advisory_responses": [],
+  "seat_failures": [],
+  "chair_rulings": [],
+  "evidence_index": [
+    {
+      "seat": "aa",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K03",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K03",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K03",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    }
+  ]
+}

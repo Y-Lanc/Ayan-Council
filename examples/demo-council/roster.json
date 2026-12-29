@@ -1,0 +1,19 @@
+{
+  "packet_sha256": "5836439e63b5eddc111cc80e62049dc9a3d68e61b84b4a4db27718eb692f0604",
+  "resolved_at": "2026-11-24T16:49+08:00",
+  "seats": {
+    "aa": {
+      "model_key": "vendor-a/model-x",
+      "provider_model": "vendor-a/model-x",
+      "route": "direct",
+      "standing": true
+    },
+    "bb": {
+      "model_key": "vendor-b/model-y",
+      "provider_model": "vendor-b/model-y",
+      "route": "relay",
+      "standing": true
+    }
+  },
+  "missing": []
+}

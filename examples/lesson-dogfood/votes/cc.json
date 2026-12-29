@@ -1,0 +1,46 @@
+{
+  "seat": "cc",
+  "provider_model": "relay/cc",
+  "round": 3,
+  "packet_sha256": "e30a34f3f8f5eac84a074910c92ca68cb5bcabd1178c032fff09a44eea416fe4",
+  "votes": [
+    {
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "缺快照时 B 最稳",
+      "falsifier": "快照补齐",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:13"
+        }
+      ]
+    },
+    {
+      "candidate_id": "K02",
+      "recommend": true,
+      "reason": "补齐后切 A 是可行路径",
+      "falsifier": "绑定缺失仍计票",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:13"
+        }
+      ]
+    },
+    {
+      "candidate_id": "K03",
+      "recommend": true,
+      "reason": "这是前提不是选项",
+      "falsifier": "包内不要求",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:12"
+        }
+      ]
+    }
+  ],
+  "preferred": "K02",
+  "unresolved_fatal_objection": false
+}

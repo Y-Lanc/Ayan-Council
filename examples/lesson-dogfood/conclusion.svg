@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="684" height="290" viewBox="0 0 684 290" font-family="-apple-system, Segoe UI, Microsoft YaHei, sans-serif">
+<rect width="684" height="290" fill="#ffffff"/>
+<text x="16" y="30" font-size="17" font-weight="600" fill="#1b1f24">council-lesson-2026-11-25</text>
+<text x="16" y="52" font-size="12" fill="#57606a">结论有效　门槛 2/3　投票轮 3　模式 evaluate</text>
+<text x="16" y="70" font-size="11" fill="#8b949e">sha256 e30a34f3f8f5eac8…　生成 2026-11-25T00:06+08:00</text>
+<text x="16" y="88" font-size="12" font-weight="600" fill="#57606a">候选</text>
+<text x="277" y="88" font-size="12" font-weight="600" fill="#57606a" text-anchor="middle">aa</text>
+<text x="351" y="88" font-size="12" font-weight="600" fill="#57606a" text-anchor="middle">bb</text>
+<text x="425" y="88" font-size="12" font-weight="600" fill="#57606a" text-anchor="middle">cc</text>
+<text x="474" y="88" font-size="12" font-weight="600" fill="#57606a">结果</text>
+<rect x="8" y="96" width="668" height="40" fill="#fbfcfd"/>
+<text x="16" y="120" font-size="12" fill="#1b1f24">K01 保持 B：投票轮由人显式发起</text>
+<rect x="246" y="101" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>aa：赞成</title></rect>
+<text x="277" y="120" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<rect x="320" y="101" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>bb：赞成</title></rect>
+<text x="351" y="120" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<rect x="394" y="101" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>cc：赞成</title></rect>
+<text x="425" y="120" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<text x="474" y="120" font-size="12" font-weight="600" fill="#1a7f37">通过 3/3</text>
+<text x="558" y="120" font-size="11" fill="#6e7781">达门槛</text>
+<text x="16" y="160" font-size="12" fill="#1b1f24">K02 切 A，但以「触发器锁定并…</text>
+<rect x="246" y="141" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>aa：赞成</title></rect>
+<text x="277" y="160" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<rect x="320" y="141" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>bb：赞成</title></rect>
+<text x="351" y="160" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<rect x="394" y="141" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>cc：赞成</title></rect>
+<text x="425" y="160" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<text x="474" y="160" font-size="12" font-weight="600" fill="#1a7f37">通过 3/3</text>
+<text x="558" y="160" font-size="11" fill="#6e7781">达门槛</text>
+<rect x="8" y="176" width="668" height="40" fill="#fbfcfd"/>
+<text x="16" y="200" font-size="12" fill="#1b1f24">K03 共同底线：票可从原文重推…</text>
+<rect x="246" y="181" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>aa：赞成</title></rect>
+<text x="277" y="200" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<rect x="320" y="181" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>bb：赞成</title></rect>
+<text x="351" y="200" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<rect x="394" y="181" width="62" height="30" rx="6" fill="#e3f6e6" stroke="#8fce9c"><title>cc：赞成</title></rect>
+<text x="425" y="200" font-size="13" fill="#3d444d" text-anchor="middle">✓</text>
+<text x="474" y="200" font-size="12" font-weight="600" fill="#1a7f37">通过 3/3</text>
+<text x="558" y="200" font-size="11" fill="#6e7781">达门槛</text>
+<rect x="16" y="246" width="14" height="14" rx="3" fill="#e3f6e6" stroke="#8fce9c"/>
+<text x="36" y="257" font-size="11" fill="#57606a">✓ 赞成</text>
+<rect x="77.2" y="246" width="14" height="14" rx="3" fill="#fde5e5" stroke="#e3a3a3"/>
+<text x="97.2" y="257" font-size="11" fill="#57606a">✗ 反对</text>
+<rect x="138.4" y="246" width="14" height="14" rx="3" fill="#fff3d6" stroke="#e2c583"/>
+<text x="158.4" y="257" font-size="11" fill="#57606a">废 作废</text>
+<rect x="205.8" y="246" width="14" height="14" rx="3" fill="#eef1f5" stroke="#b9c2cf"/>
+<text x="225.8" y="257" font-size="11" fill="#57606a">弃 弃权</text>
+<rect x="273.20000000000005" y="246" width="14" height="14" rx="3" fill="#fafafa" stroke="#d6d6d6"/>
+<text x="293.20000000000005" y="257" font-size="11" fill="#57606a">缺 缺席</text>
+</svg>

@@ -1,0 +1,33 @@
+{
+  "_readme": "把本文件复制成 providers.local.json 再改。只写 key 的环境变量名（keyEnv），不要写 key 本身。",
+  "_apiType": "anthropic-messages | openai-chat-completions",
+  "_note": "键名是「provider_model」——议题包里写的那个 id。值说明这条 id 实际去哪、用哪个模型名、从哪个环境变量取 key。",
+
+  "_routePrefixes": {
+    "_doc": "线路类别（direct / relay / local）优先按这里的前缀判断，没写才用内置的常见厂商表。用别的厂商时在这里声明。",
+    "direct": ["vendor-a/"],
+    "relay": ["vendor-b/"]
+  },
+
+  "relay/example-chat": {
+    "provider": "relay",
+    "model": "example-chat",
+    "baseUrl": "https://relay.example/v1",
+    "apiType": "openai-chat-completions",
+    "keyEnv": "PROJECT_RELAY_API_KEY"
+  },
+  "vendor-a/model-x": {
+    "provider": "vendor-a",
+    "baseUrl": "https://api.vendor-a.example/v1",
+    "apiType": "openai-chat-completions",
+    "model": "model-x",
+    "keyEnv": "VENDOR_A_API_KEY"
+  },
+  "vendor-b/model-y": {
+    "provider": "vendor-b",
+    "baseUrl": "https://api.vendor-b.example/v1",
+    "apiType": "anthropic-messages",
+    "model": "model-y",
+    "keyEnv": "VENDOR_B_API_KEY"
+  }
+}

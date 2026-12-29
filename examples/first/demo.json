@@ -1,0 +1,25 @@
+{
+  "id": "D01",
+  "council": "手册样例",
+  "status": "draft",
+  "created_by": "示例制卡员",
+  "created_at": "2026-12-26T10:00:00+08:00",
+  "question": "手册封面有修订日期和印刷日期，哪些已确认，哪些仍需核对？",
+  "materials": [],
+  "deliverable": {
+    "kind": "conclusion+basis+unknowns+next"
+  },
+  "budget": {
+    "max_tokens": 2000,
+    "max_cny": 0.5
+  },
+  "seat": {
+    "name": "offline",
+    "provider": "local",
+    "provider_model": "ollama/sample"
+  },
+  "verify_commands": [],
+  "execution": {
+    "mode": "demo"
+  }
+}

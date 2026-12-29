@@ -1,0 +1,18 @@
+Ayan Council · 会商台
+Project and commercial licensing contact: Y-Lanc
+https://github.com/Y-Lanc/Ayan-Council
+
+本版使用会商台非商业使用许可 1.0。完整条款见 LICENSE，商用申请见 COMMERCIAL.md。
+本版不改变旧版本中已经有效授出的权利。
+
+项目沿革与原有署名
+
+multi-model-council
+Copyright 2026 The multi-model-council Authors
+
+This product includes software developed by The multi-model-council Authors.
+
+早期版本 1.14.0 的署名为 Copyright (c) 2026 Afei。
+本版沿用原项目署名。旧版本的许可和声明以相应版本所附文件为准。
+
+第三方依赖：无（零依赖）。运行时只通过 HTTP 调用使用者自己配置的模型接口。

@@ -1,0 +1,34 @@
+{
+  "seat": "aa",
+  "provider_model": "vendor-a/model-x",
+  "round": 2,
+  "packet_sha256": "5836439e63b5eddc111cc80e62049dc9a3d68e61b84b4a4db27718eb692f0604",
+  "votes": [
+    {
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "量算成立：压缩后 90 天约 600 GB，单月余量 2 TB 放得下",
+      "falsifier": "压缩比实测只有 1/2 而不是 1/6",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:13"
+        }
+      ]
+    },
+    {
+      "candidate_id": "K02",
+      "recommend": false,
+      "reason": "把访问日志压到 30 天等于放弃跨月排查，而包里明确提到这类场景",
+      "falsifier": "证明跨月排查从未发生且不可能发生",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:10"
+        }
+      ]
+    }
+  ],
+  "preferred": "K01",
+  "unresolved_fatal_objection": false
+}

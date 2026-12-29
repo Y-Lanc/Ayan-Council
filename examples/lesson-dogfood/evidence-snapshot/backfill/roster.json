@@ -1,0 +1,25 @@
+{
+  "packet_sha256": "e30a34f3f8f5eac84a074910c92ca68cb5bcabd1178c032fff09a44eea416fe4",
+  "resolved_at": "2026-11-25T00:06+08:00",
+  "seats": {
+    "aa": {
+      "model_key": "direct/aa",
+      "provider_model": "direct/aa",
+      "route": "direct",
+      "standing": true
+    },
+    "bb": {
+      "model_key": "direct/bb",
+      "provider_model": "direct/bb",
+      "route": "direct",
+      "standing": true
+    },
+    "cc": {
+      "model_key": "relay/cc",
+      "provider_model": "relay/cc",
+      "route": "relay",
+      "standing": true
+    }
+  },
+  "missing": []
+}

@@ -1,0 +1,17 @@
+{
+  "rounds": [
+    {
+      "key": "backfill",
+      "at": "2026-11-28T01:00+08:00",
+      "files": {
+        "LESSON.md": "1d957782fae4e83790fcbf8aa4e64aed6b96e0b7860989405aa30eee52bedf8f",
+        "NOTE-cc-旧文本.md": "06a9968764d9be39af950c1378534ad6a702642070aaabe6d1dc596e3a6911aa",
+        "candidates.json": "848eb3aef4084dc9aba90724d1dac995e9c9c6384ff7e77e1d89c3ed0b49167e",
+        "packet.md": "e30a34f3f8f5eac84a074910c92ca68cb5bcabd1178c032fff09a44eea416fe4",
+        "roster.json": "1984a18fefe80fcc17b584857dd9892c834258e49871cf7929c34774914d1112"
+      },
+      "backfilled": true,
+      "late": false
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "seat": "bb",
+  "provider_model": "vendor-b/model-y",
+  "round": 2,
+  "packet_sha256": "5836439e63b5eddc111cc80e62049dc9a3d68e61b84b4a4db27718eb692f0604",
+  "votes": [
+    {
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "K01 采纳了价值分层，把长期保留留给错误日志，量上也站得住",
+      "falsifier": "压缩归档后检索成本高于保存成本",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:9"
+        }
+      ]
+    },
+    {
+      "candidate_id": "K02",
+      "recommend": false,
+      "reason": "包里没有历史排查记录支持\"延长访问日志保存期\"的收益",
+      "falsifier": "出现一次只能靠 30 天前访问日志定位的故障",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:16"
+        }
+      ]
+    }
+  ],
+  "preferred": "K01",
+  "unresolved_fatal_objection": false
+}

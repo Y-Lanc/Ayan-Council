@@ -1,0 +1,15 @@
+{
+  "rounds": [
+    {
+      "key": "backfill",
+      "at": "2026-11-28T00:50+08:00",
+      "files": {
+        "candidates.json": "27e8100d3728197667d0b6fd0444a2ae562f94234a8c41378afe5f9208966d67",
+        "packet.md": "5836439e63b5eddc111cc80e62049dc9a3d68e61b84b4a4db27718eb692f0604",
+        "roster.json": "628747d743b0379148e0a85e1f19ef9d8e7bff4191f08e974b62d81ade098ed9"
+      },
+      "backfilled": true,
+      "late": false
+    }
+  ]
+}

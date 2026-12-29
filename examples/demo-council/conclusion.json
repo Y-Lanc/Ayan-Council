@@ -1,0 +1,76 @@
+{
+  "packet_sha256": "5836439e63b5eddc111cc80e62049dc9a3d68e61b84b4a4db27718eb692f0604",
+  "status": "ok",
+  "passed": [
+    "K01"
+  ],
+  "failed": [
+    "K02"
+  ],
+  "abstained": [],
+  "unresolved": [],
+  "votes": [
+    {
+      "seat": "aa",
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "量算成立：压缩后 90 天约 600 GB，单月余量 2 TB 放得下",
+      "falsifier": "压缩比实测只有 1/2 而不是 1/6"
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K02",
+      "recommend": false,
+      "reason": "把访问日志压到 30 天等于放弃跨月排查，而包里明确提到这类场景",
+      "falsifier": "证明跨月排查从未发生且不可能发生"
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "K01 采纳了价值分层，把长期保留留给错误日志，量上也站得住",
+      "falsifier": "压缩归档后检索成本高于保存成本"
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K02",
+      "recommend": false,
+      "reason": "包里没有历史排查记录支持\"延长访问日志保存期\"的收益",
+      "falsifier": "出现一次只能靠 30 天前访问日志定位的故障"
+    }
+  ],
+  "advisory": [],
+  "advisory_responses": [],
+  "seat_failures": [],
+  "chair_rulings": [],
+  "evidence_index": [
+    {
+      "seat": "aa",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:10",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:9",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:16",
+      "ok": true
+    }
+  ]
+}

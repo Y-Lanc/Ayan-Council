@@ -1,0 +1,46 @@
+{
+  "seat": "aa",
+  "provider_model": "direct/aa",
+  "round": 3,
+  "packet_sha256": "e30a34f3f8f5eac84a074910c92ca68cb5bcabd1178c032fff09a44eea416fe4",
+  "votes": [
+    {
+      "candidate_id": "K01",
+      "recommend": true,
+      "reason": "当前缺口下 B 成立",
+      "falsifier": "快照补齐后仍选 B",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:12"
+        }
+      ]
+    },
+    {
+      "candidate_id": "K02",
+      "recommend": true,
+      "reason": "补齐快照即可切 A，终稿仍留人",
+      "falsifier": "触发器无法锁定快照",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:13"
+        }
+      ]
+    },
+    {
+      "candidate_id": "K03",
+      "recommend": true,
+      "reason": "这是任何方案的底线",
+      "falsifier": "包内不要求可重推",
+      "evidence": [
+        {
+          "kind": "file",
+          "ref": "packet.md:12"
+        }
+      ]
+    }
+  ],
+  "preferred": "K02",
+  "unresolved_fatal_objection": false
+}

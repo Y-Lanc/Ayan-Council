@@ -1,0 +1,8 @@
+{
+  "ollama/aa": {
+    "local": "ollama/aa"
+  },
+  "ollama/bb": {
+    "local": "ollama/bb"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-11-24T20:17+08:00",
+  "packet_sha256": "5836439e63b5eddc111cc80e62049dc9a3d68e61b84b4a4db27718eb692f0604",
+  "id": "council-demo-2026-11-25",
+  "mode": "evaluate",
+  "privacy": "官方",
+  "question": "服务日志保留 30 天还是 90 天？",
+  "threshold": {
+    "num": 2,
+    "den": 2,
+    "text": "2/2"
+  },
+  "voting_round": 2,
+  "status": "ok",
+  "quorum": {
+    "required": 2,
+    "present": 2,
+    "absent": []
+  },
+  "seats": [
+    {
+      "seat": "aa",
+      "standing": true,
+      "present": true,
+      "provider_model": "vendor-a/model-x",
+      "route": "direct",
+      "failed": false,
+      "recovered": false,
+      "fatal_objection": false,
+      "preferred": "K01"
+    },
+    {
+      "seat": "bb",
+      "standing": true,
+      "present": true,
+      "provider_model": "vendor-b/model-y",
+      "route": "relay",
+      "failed": false,
+      "recovered": false,
+      "fatal_objection": false,
+      "preferred": "K01"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "K01",
+      "title": "访问日志 90 天压缩归档，错误日志与关键链路长期保留",
+      "summary": "采纳 aa 的量算（压缩后 90 天约 600 GB，放得下），同时采纳 bb 的价值分层：把长期保留留给错误日志与关键链路。",
+      "yes": 2,
+      "no": 0,
+      "void": 0,
+      "abstain": 0,
+      "absent": 0,
+      "outcome": "passed",
+      "reason": "达门槛",
+      "cells": {
+        "aa": {
+          "mark": "yes",
+          "reason": "量算成立：压缩后 90 天约 600 GB，单月余量 2 TB 放得下",
+          "falsifier": "压缩比实测只有 1/2 而不是 1/6"
+        },
+        "bb": {
+          "mark": "yes",
+          "reason": "K01 采纳了价值分层，把长期保留留给错误日志，量上也站得住",
+          "falsifier": "压缩归档后检索成本高于保存成本"
+        }
+      }
+    },
+    {
+      "candidate_id": "K02",
+      "title": "访问日志 30 天，其余预算用于扩盘与检索能力",
+      "summary": "采纳 bb 的取舍（无合规要求时按期价值决定），把预算投到扩盘与检索，而不是拉长低价值数据的保存期。",
+      "yes": 0,
+      "no": 2,
+      "void": 0,
+      "abstain": 0,
+      "absent": 0,
+      "outcome": "failed",
+      "reason": "多数反对",
+      "cells": {
+        "aa": {
+          "mark": "no",
+          "reason": "把访问日志压到 30 天等于放弃跨月排查，而包里明确提到这类场景",
+          "falsifier": "证明跨月排查从未发生且不可能发生"
+        },
+        "bb": {
+          "mark": "no",
+          "reason": "包里没有历史排查记录支持\"延长访问日志保存期\"的收益",
+          "falsifier": "出现一次只能靠 30 天前访问日志定位的故障"
+        }
+      }
+    }
+  ],
+  "note": "第 1 轮：aa 选 90 天（压缩归档），bb 选 30 天（价值分层）。两席的分歧点在\"跨月排查是否真的会发生\"，包里没给历史记录。",
+  "void_votes": [],
+  "fatal_objections": [],
+  "advisory": [],
+  "advisory_responses": [],
+  "unresponded": [],
+  "status_reasons": [],
+  "seat_failures": [],
+  "absent_external": [],
+  "substitutions": [],
+  "chair_rulings": [],
+  "evidence_index": [
+    {
+      "seat": "aa",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:10",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:9",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:16",
+      "ok": true
+    }
+  ]
+}

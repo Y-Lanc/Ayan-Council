@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "_note": "1B 命令白名单（数据文件，代码只读它，不内嵌）。白名单只防明文拼接与误操作，不是安全边界：卡内 node 脚本一旦批准执行，拥有进程全部权限。",
+  "platforms": {
+    "win32": {
+      "executables": [
+        "node.exe"
+      ],
+      "readonly": [
+        "findstr",
+        "where",
+        "fc"
+      ]
+    },
+    "darwin": {
+      "executables": [
+        "node"
+      ],
+      "readonly": [
+        "ls",
+        "cat",
+        "grep",
+        "wc",
+        "head",
+        "tail"
+      ]
+    },
+    "linux": {
+      "executables": [
+        "node"
+      ],
+      "readonly": [
+        "ls",
+        "cat",
+        "grep",
+        "wc",
+        "head",
+        "tail"
+      ]
+    }
+  },
+  "denied": [
+    "npx",
+    "npm",
+    "pnpm",
+    "yarn",
+    "bunx",
+    "rm",
+    "del",
+    "erase",
+    "rd",
+    "rmdir",
+    "format",
+    "mkfs",
+    "dd",
+    "git",
+    "svn",
+    "hg",
+    "powershell",
+    "pwsh",
+    "cmd",
+    "sh",
+    "bash",
+    "zsh",
+    "fish",
+    "cscript",
+    "wscript",
+    "curl",
+    "wget",
+    "ssh",
+    "scp",
+    "ftp",
+    "telnet",
+    "nc",
+    "ncat",
+    "python",
+    "python3",
+    "pip",
+    "pip3",
+    "ruby",
+    "perl",
+    "php",
+    "java",
+    "javac",
+    "reg",
+    "regedit",
+    "schtasks",
+    "sc",
+    "net",
+    "netsh",
+    "taskkill",
+    "wmic",
+    "find"
+  ],
+  "nodeForbiddenFlags": [
+    "-e",
+    "--eval",
+    "-p",
+    "--print",
+    "--import",
+    "-r",
+    "--require",
+    "--loader",
+    "--experimental-loader",
+    "-i",
+    "--inspect",
+    "--inspect-brk",
+    "--env-file",
+    "--env-file-if-exists"
+  ],
+  "forbiddenArgPatterns": [
+    "-exec",
+    "-execdir",
+    "-ok",
+    "-okdir"
+  ]
+}

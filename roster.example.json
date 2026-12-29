@@ -1,0 +1,13 @@
+{
+  "_readme": "把本文件复制成 roster.local.json 再改。它回答一件事：议题包里写的 model_key，在本机该用哪条线、哪个模型 id。",
+  "_shape": "{ \"厂商/模型\": { direct | relay | local: \"provider_model\", thoughtLevel?: \"low|high|max|enabled\" } }",
+  "_routes": "direct=厂商官方直连（可处理隐私）；relay=第三方中转（只发脱敏材料）；local=本机推理。route 要与议题包里的声明一致，不一致会被拒收。",
+
+  "vendor-a/model-x": {
+    "direct": "vendor-a/model-x"
+  },
+  "vendor-b/model-y": {
+    "relay": "vendor-b/model-y",
+    "thoughtLevel": "high"
+  }
+}

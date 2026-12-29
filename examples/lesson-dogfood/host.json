@@ -1,0 +1,32 @@
+{
+  "drop": "council-drop-lesson0000",
+  "outputs": {
+    "r1": {
+      "aa": "r1-a.out",
+      "bb": "r1-b.out",
+      "cc": "r1-c.out"
+    },
+    "r2": {
+      "aa": "r2-a.out",
+      "bb": "r2-b.out",
+      "cc": "r2-c.out"
+    },
+    "r3": {
+      "aa": "r3-a.out",
+      "bb": "r3-b.out",
+      "cc": "r3-c.out"
+    }
+  },
+  "agents_dir": ".zcode/agents",
+  "thought": {
+    "aa": "high",
+    "bb": "high",
+    "cc": "high"
+  },
+  "candidates_sha256": {
+    "r3": "848eb3aef4084dc9aba90724d1dac995e9c9c6384ff7e77e1d89c3ed0b49167e"
+  },
+  "schema": 1,
+  "upgraded_at": "2026-11-25T00:54+08:00",
+  "upgraded_from": 0
+}

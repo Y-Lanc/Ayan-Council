@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-11-25T00:06+08:00",
+  "packet_sha256": "e30a34f3f8f5eac84a074910c92ca68cb5bcabd1178c032fff09a44eea416fe4",
+  "id": "council-lesson-2026-11-25",
+  "mode": "evaluate",
+  "privacy": "官方",
+  "question": "投票轮要不要交给触发器全自动跑完？",
+  "threshold": {
+    "num": 2,
+    "den": 3,
+    "text": "2/3"
+  },
+  "voting_round": 3,
+  "status": "ok",
+  "cross_exam": [
+    {
+      "seat": "aa",
+      "text": "最该驳的是「记录链必须独立于执行者」这条原则：包内没有这句，只有「票必须能从原文重推」。只要原文如实保留，重推就能做。\n\n立场：维持"
+    },
+    {
+      "seat": "bb",
+      "text": "我驳「A 的产出必然可复核」：可复核与不可验证不能同时是一个方案的最坏结果，论证的承重梁断了。\n\n立场：维持"
+    },
+    {
+      "seat": "cc",
+      "text": "最该驳的是「记录链必须独立于执行者」这个前提，包内没有出处。\n\n与我一致的那条（投 B）我也认同，所以本轮不改。\n\n立场：维持"
+    }
+  ],
+  "quorum": {
+    "required": 2,
+    "present": 3,
+    "absent": []
+  },
+  "seats": [
+    {
+      "seat": "aa",
+      "standing": true,
+      "present": true,
+      "provider_model": "direct/aa",
+      "route": "direct",
+      "failed": false,
+      "recovered": false,
+      "fatal_objection": false,
+      "preferred": "K02"
+    },
+    {
+      "seat": "bb",
+      "standing": true,
+      "present": true,
+      "provider_model": "direct/bb",
+      "route": "direct",
+      "failed": false,
+      "recovered": false,
+      "fatal_objection": false,
+      "preferred": "K01"
+    },
+    {
+      "seat": "cc",
+      "standing": true,
+      "present": true,
+      "provider_model": "relay/cc",
+      "route": "relay",
+      "failed": false,
+      "recovered": false,
+      "fatal_objection": false,
+      "preferred": "K02"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "K01",
+      "title": "保持 B：投票轮由人显式发起",
+      "summary": "bb、cc 第 1 轮的主张；质证后三席都写「立场：维持」。",
+      "yes": 3,
+      "no": 0,
+      "void": 0,
+      "abstain": 0,
+      "absent": 0,
+      "outcome": "passed",
+      "reason": "达门槛",
+      "cells": {
+        "aa": {
+          "mark": "yes",
+          "reason": "当前缺口下 B 成立",
+          "falsifier": "快照补齐后仍选 B"
+        },
+        "bb": {
+          "mark": "yes",
+          "reason": "决定性环节要留在人手里",
+          "falsifier": "记录链能真正独立于执行者"
+        },
+        "cc": {
+          "mark": "yes",
+          "reason": "缺快照时 B 最稳",
+          "falsifier": "快照补齐"
+        }
+      }
+    },
+    {
+      "candidate_id": "K02",
+      "title": "切 A，但以「触发器锁定并校验候选快照」为前置",
+      "summary": "aa 的有限定 A + bb/cc 的改投条件。三席都承认「快照是硬前置」。",
+      "yes": 3,
+      "no": 0,
+      "void": 0,
+      "abstain": 0,
+      "absent": 0,
+      "outcome": "passed",
+      "reason": "达门槛",
+      "cells": {
+        "aa": {
+          "mark": "yes",
+          "reason": "补齐快照即可切 A，终稿仍留人",
+          "falsifier": "触发器无法锁定快照"
+        },
+        "bb": {
+          "mark": "yes",
+          "reason": "若快照能锁定并可验，A 可接受",
+          "falsifier": "快照无法校验"
+        },
+        "cc": {
+          "mark": "yes",
+          "reason": "补齐后切 A 是可行路径",
+          "falsifier": "绑定缺失仍计票"
+        }
+      }
+    },
+    {
+      "candidate_id": "K03",
+      "title": "共同底线：票可从原文重推、快照与候选表绑定、门禁只算不执行",
+      "summary": "任何方案都得满足的门槛，不是可选项。",
+      "yes": 3,
+      "no": 0,
+      "void": 0,
+      "abstain": 0,
+      "absent": 0,
+      "outcome": "passed",
+      "reason": "达门槛",
+      "cells": {
+        "aa": {
+          "mark": "yes",
+          "reason": "这是任何方案的底线",
+          "falsifier": "包内不要求可重推"
+        },
+        "bb": {
+          "mark": "yes",
+          "reason": "底线不可省",
+          "falsifier": "包内不要求绑定"
+        },
+        "cc": {
+          "mark": "yes",
+          "reason": "这是前提不是选项",
+          "falsifier": "包内不要求"
+        }
+      }
+    }
+  ],
+  "note": "K01 与 K02 互斥（B 与 A），K03 是两者共同的前置。三席在质证轮都写「维持」，没有改票。",
+  "void_votes": [],
+  "fatal_objections": [],
+  "advisory": [],
+  "advisory_responses": [],
+  "unresponded": [],
+  "status_reasons": [],
+  "seat_failures": [],
+  "absent_external": [],
+  "substitutions": [],
+  "chair_rulings": [],
+  "evidence_index": [
+    {
+      "seat": "aa",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "aa",
+      "candidate_id": "K03",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "bb",
+      "candidate_id": "K03",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K01",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K02",
+      "kind": "file",
+      "ref": "packet.md:13",
+      "ok": true
+    },
+    {
+      "seat": "cc",
+      "candidate_id": "K03",
+      "kind": "file",
+      "ref": "packet.md:12",
+      "ok": true
+    }
+  ]
+}
